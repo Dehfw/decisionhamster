@@ -6,9 +6,9 @@ Diese Erklärung beschreibt, welche Daten die App „Entscheidungs-Hamster" vera
 
 ## Verantwortlicher
 
-David Schiminski
-Lechstr. 24
-90451 Nürnberg
+David Schiminski  
+Lechstr. 24  
+90451 Nürnberg  
 E-Mail: riyals.viele.8w@icloud.com
 
 ## Was auf deinem Gerät bleibt
